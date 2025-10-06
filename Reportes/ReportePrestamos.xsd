@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="ReportePrestamosDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+  <xs:element name="ReportePrestamosDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="ReportePrestamos">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="CLI_NRO_DOCUMENTO" type="xs:string" minOccurs="0" />
+              <xs:element name="CLIENTE" type="xs:string" minOccurs="0" />
+              <xs:element name="CLI_RAZON_SOCIAL" type="xs:string" minOccurs="0" />
+              <xs:element name="CLI_DIRECCION" type="xs:string" minOccurs="0" />
+              <xs:element name="CLI_TELEFONO" type="xs:string" minOccurs="0" />
+              <xs:element name="PRE_ID" type="xs:int" minOccurs="0" />
+              <xs:element name="PRE_TIPO_PRESTAMO" type="xs:string" minOccurs="0" />
+              <xs:element name="PRE_MONTO" type="xs:decimal" minOccurs="0" />
+              <xs:element name="PRE_TASA_INTERES" type="xs:decimal" minOccurs="0" />
+              <xs:element name="PRE_PLAZO_MESES" type="xs:int" minOccurs="0" />
+              <xs:element name="PRE_FECHA_DESEMBOLSO" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="PRE_CUOTA_MENSUAL" type="xs:decimal" minOccurs="0" />
+              <xs:element name="PRE_TOTAL_INTERES" type="xs:decimal" minOccurs="0" />
+              <xs:element name="PRE_TOTAL_PAGAR" type="xs:decimal" minOccurs="0" />
+              <xs:element name="PRE_ESTADO" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" />
+    </xs:appinfo>
+  </xs:annotation>
+</xs:schema>
+
+
